@@ -671,7 +671,7 @@ html[dir="rtl"] .browser-lines span:first-child { width: 100%; }
 /* About */
 .availability { display: inline-flex; align-items: center; gap: 10px; margin: -12px 0 24px; padding: 7px 12px; border: 1px solid var(--ink); color: var(--ink); background: var(--white); font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
 .availability-dot { width: 8px; height: 8px; border-radius: 50%; background: #1fae5b; box-shadow: 0 0 0 4px rgba(31,174,91,.18); }
-.about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(28px, 5vw, 80px); align-items: start; }
+.about-grid { display: grid; grid-template-columns: 1fr; gap: clamp(28px, 5vw, 80px); align-items: start; }
 .about-copy p { max-width: 58ch; color: var(--muted); font-size: 1.05rem; line-height: 1.75; }
 .about-copy p + p { margin-top: 18px; }
 .about-copy .about-lead { color: var(--ink); font-size: clamp(1.4rem, 2.4vw, 2rem); font-weight: 750; line-height: 1.25; }
@@ -697,8 +697,9 @@ html[dir="rtl"] .browser-lines span:first-child { width: 100%; }
 }
 @media (max-width: 600px) {
   .process-grid { grid-template-columns: 1fr; }
-  }
-html[dir="rtl"] 
+}
+html[dir="rtl"] .project-facts dt, html[dir="rtl"] .process-number, html[dir="rtl"] .availability { letter-spacing: 0; }
+
 /* Experience as parallel cards (roles run at the same time) */
 .timeline { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 22px); border-top: 0; }
 .timeline::before, .timeline-item::before, html[dir="rtl"] .timeline::before, html[dir="rtl"] .timeline-item::before { display: none; }
