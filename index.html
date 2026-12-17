@@ -15,7 +15,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=2" />
+    <link rel="stylesheet" href="styles.css?v=8" />
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
   </head>
@@ -39,6 +39,7 @@
         </button>
 
         <div class="nav-menu" id="nav-menu">
+          <a href="#about">About</a>
           <a href="#projects">Projects</a>
           <a href="#experience">Experience</a>
           <a href="#skills">Skills</a>
@@ -52,6 +53,7 @@
         <div class="container hero-grid">
           <div class="hero-copy">
             <p class="eyebrow"><span>COMPUTER ENGINEERING &amp; NETWORKS STUDENT</span></p>
+            <p class="availability"><span class="availability-dot" aria-hidden="true"></span><span>Open to internships &amp; learning opportunities</span></p>
             <h1 class="display">
               <span>REVAL</span>
               <span class="name-last">SROUJI<span class="name-period">.</span></span>
@@ -91,6 +93,23 @@
           </aside>
         </div>
       </section>
+      <section class="section about" id="about">
+        <div class="container">
+          <div class="section-heading">
+            <div class="section-kicker">About</div>
+            <h2>ABOUT ME</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-copy">
+              <p class="about-lead">I'm curious about how technology works, and how it feels to the people who use it.</p>
+              <p>I'm a Computer Engineering &amp; Networks student at the University of Jeddah. My interests meet where engineering and design overlap: <strong>UI/UX design</strong>, <strong>artificial intelligence</strong>, <strong>drones</strong> and <strong>web development</strong>.</p>
+              <p>I design interfaces in Figma, explore AI ideas with Python and RAG, am learning to program and fly drones, and build websites and tools that people actually use. What ties it all together is turning an idea into something real.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
 <section class="section projects" id="projects">
         <div class="container">
           <div class="section-heading">
@@ -121,6 +140,10 @@
                     An AI-powered educational system that analyzes students' learning weaknesses and helps
                     strengthen them through a more personalized learning experience.
                   </p>
+                  <dl class="project-facts">
+                    <div><dt>Role</dt><dd>Team project · AI Champions Challenge</dd></div>
+                    <div><dt>Tools</dt><dd>Python · AI</dd></div>
+                  </dl>
                   <ul>
                     <li>AI</li>
                     <li>Education</li>
@@ -140,7 +163,7 @@
                 <span class="project-number">02</span>
                 <div class="project-meta">
                   <span class="project-category">UX / User Research</span>
-                  <h3>UX RESEARCH</h3>
+                  <h3>CALORIE TRACKER</h3>
                 </div>
               </div>
 
@@ -159,14 +182,19 @@
 
                 <div class="project-detail">
                   <p>
-                    A user research project focused on understanding user needs, behaviors, pain points,
-                    and opportunities to improve the overall product experience.
+                    An individual UX case study for a calorie tracker app: I ran the full research process
+                    (user interviews, surveys and competitor analysis) and turned the findings into user flows,
+                    wireframes and interactive prototypes in Figma.
                   </p>
+                  <dl class="project-facts">
+                    <div><dt>Role</dt><dd>Solo UX researcher &amp; designer</dd></div>
+                    <div><dt>Tools</dt><dd>Figma · Interviews · Surveys</dd></div>
+                  </dl>
                   <ul>
-                    <li>User needs</li>
-                    <li>Behaviors</li>
-                    <li>Pain points</li>
-                    <li>Opportunities</li>
+                    <li>User interviews</li>
+                    <li>Surveys</li>
+                    <li>Competitor analysis</li>
+                    <li>Figma prototypes</li>
                   </ul>
                   <a href="https://docs.google.com/document/d/1XzIRDmErpJpkh6PgKIuDT4U7E1BZjVns3lZjhhocO18/edit?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Read UX research document">
                     <span>Read Research</span>
@@ -176,9 +204,51 @@
               </div>
             </article>
 
-            <article class="project project-split">
+            <article class="project project-grid">
               <div class="project-heading">
                 <span class="project-number">03</span>
+                <div class="project-meta">
+                  <span class="project-category">Web / Product Design</span>
+                  <h3>MERSAL</h3>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-visual visual-web">
+                  <span class="visual-tag">WEB / PLATFORM</span>
+                  <div class="browser-window" aria-hidden="true">
+                    <div class="browser-bar">Upload / Place name / Send</div>
+                    <div class="browser-lines">
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="project-detail">
+                  <p>
+                    A certificate distribution platform that lets event organizers send digital certificates to
+                    attendees via WhatsApp. I designed the organizer flow end to end (upload a certificate design,
+                    place the name field, add attendees, send) and built it with Python and Flask, deployed on Render.
+                  </p>
+                  <dl class="project-facts">
+                    <div><dt>Role</dt><dd>Designer &amp; developer</dd></div>
+                    <div><dt>Tools</dt><dd>Python · Flask · Render</dd></div>
+                  </dl>
+                  <ul>
+                    <li>Python</li>
+                    <li>Flask</li>
+                    <li>WhatsApp</li>
+                    <li>UX Flow</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="project project-split">
+              <div class="project-heading">
+                <span class="project-number">04</span>
                 <div class="project-meta">
                   <span class="project-category">Web / UI/UX</span>
                   <h3>PERSONAL PORTFOLIO</h3>
@@ -203,6 +273,10 @@
                     A personal interactive portfolio designed to showcase my projects, skills, experience,
                     and interests through a modern creative-tech experience.
                   </p>
+                  <dl class="project-facts">
+                    <div><dt>Role</dt><dd>Design &amp; development</dd></div>
+                    <div><dt>Tools</dt><dd>HTML · CSS · JavaScript · GSAP</dd></div>
+                  </dl>
                   <ul>
                     <li>Portfolio</li>
                     <li>Web</li>
@@ -220,6 +294,38 @@
         </div>
       </section>
 
+      <section class="section process" id="process">
+        <div class="container">
+          <div class="section-heading">
+            <div class="section-kicker">Process</div>
+            <h2>HOW I WORK</h2>
+          </div>
+
+          <ol class="process-grid">
+            <li class="process-step">
+              <span class="process-number">01</span>
+              <h3>Research</h3>
+              <p>Understanding the problem first: talking to users, studying similar products and exploring the technology behind it.</p>
+            </li>
+            <li class="process-step">
+              <span class="process-number">02</span>
+              <h3>Define</h3>
+              <p>Turning what I learn into a clear problem, user flows and a plan for the solution.</p>
+            </li>
+            <li class="process-step">
+              <span class="process-number">03</span>
+              <h3>Design</h3>
+              <p>Sketching the solution in Figma: wireframes and interactive prototypes for apps, AI products and Arabic right-to-left interfaces.</p>
+            </li>
+            <li class="process-step">
+              <span class="process-number">04</span>
+              <h3>Build &amp; Test</h3>
+              <p>Turning ideas into working prototypes, whether an AI tool, a web platform or a drone experiment, then testing and improving them.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
       <section class="section experience" id="experience">
         <div class="container">
           <div class="section-heading">
@@ -229,45 +335,43 @@
 
           <div class="timeline">
             <article class="timeline-item">
+              <img class="timeline-logo timeline-logo-uj" src="assets/logos/uj.png" alt="University of Jeddah logo" loading="lazy" />
               <div class="timeline-year">UNIVERSITY</div>
               <div class="timeline-details">
                 <h3>University of Jeddah</h3>
-                <p>Computer Engineering student.</p>
+                <span class="timeline-role">B.Sc. Computer Engineering and Networks — Expected 2029</span>
+                <p>Computer Engineering and Networks student.</p>
               </div>
             </article>
             <article class="timeline-item">
+              <img class="timeline-logo timeline-logo-mytrip" src="assets/logos/mytrip.png" alt="MyTrip logo" loading="lazy" />
+              <div class="timeline-year">SEP 2026 — JAN 2027</div>
+              <div class="timeline-details">
+                <h3>MyTrip</h3>
+                <span class="timeline-role">UI/UX Intern</span>
+                <p>Developing the UX/UI of the MyTrip mobile app in Figma as part of a design team, designing an Arabic right-to-left interface with a consistent visual style across screens and user flows.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <img class="timeline-logo timeline-logo-ai-club" src="assets/logos/ai-club-mark.png" alt="Artificial Intelligence Club logo" loading="lazy" />
+              <div class="timeline-year">2026 — PRESENT</div>
+              <div class="timeline-details">
+                <h3>AI Club</h3>
+                <span class="timeline-role">Projects Committee Member</span>
+                <p>Designed the UX/UI and website for AI Takes Flight, a flyadeal-supported club event, including its visual identity and game screens. Built the backend and QR-code generation modules of the club's attendance tracker (Google Apps Script + Sheets).</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <img class="timeline-logo timeline-logo-tuwaiq" src="assets/logos/tuwaiq.png" alt="Tuwaiq Club logo" loading="lazy" />
               <div class="timeline-year">2026 — PRESENT</div>
               <div class="timeline-details">
                 <h3>Tuwaiq Club</h3>
                 <span class="timeline-role">Member — Drones Track</span>
-                <p>Member of the Drones Track, exploring drone systems, hardware, and emerging technologies.</p>
+                <p>Member of the Drones Track, exploring drone systems, hardware, and emerging technologies. Led a drone programming and control workshop.</p>
               </div>
             </article>
             <article class="timeline-item">
-              <div class="timeline-year">2026 — PRESENT</div>
-              <div class="timeline-details">
-                <h3>AI Club</h3>
-                <span class="timeline-role">Project Management Member</span>
-                <p>Member of the Project Management team, contributing to organizing technical initiatives, coordinating tasks, and working within a team.</p>
-              </div>
-            </article>
-            <article class="timeline-item">
-              <div class="timeline-year">2026 — PRESENT</div>
-              <div class="timeline-details">
-                <h3>SDC</h3>
-                <span class="timeline-role">Community Member</span>
-                <p>Active member of the SDC Saudi community, participating in technical and community activities.</p>
-              </div>
-            </article>
-            <article class="timeline-item">
-              <div class="timeline-year">2026 — PRESENT</div>
-              <div class="timeline-details">
-                <h3>MyTrip</h3>
-                <span class="timeline-role">Intern UI/UX</span>
-                <p>Intern gaining practical experience and skills in UI/UX design, contributing to real-world projects and learning from industry professionals.</p>
-              </div>
-            </article>
-            <article class="timeline-item">
+              <img class="timeline-logo timeline-logo-egvr" src="assets/logos/egvr.png" alt="EG&amp;VR logo" loading="lazy" />
               <div class="timeline-year">2026 — PRESENT</div>
               <div class="timeline-details">
                 <h3>EG&amp;VR</h3>
@@ -276,11 +380,11 @@
               </div>
             </article>
             <article class="timeline-item">
-              <div class="timeline-year">2026 — PRESENT</div>
+              <div class="timeline-year">SEP — OCT 2026</div>
               <div class="timeline-details">
-                <h3>MCC Club</h3>
-                <span class="timeline-role">Member of Planning and Organization</span>
-                <p>Member of the Planning and Organization team, contributing to planning club activities and coordinating their execution.</p>
+                <h3>Shams Volunteer Team</h3>
+                <span class="timeline-role">Project Management Volunteer</span>
+                <p>Volunteered with the project management team, helping plan and coordinate the team's initiatives.</p>
               </div>
             </article>
           </div>
@@ -297,19 +401,19 @@
           <div class="skills-grid">
             <article class="skill-group">
               <h3>TECHNICAL</h3>
-              <ul class="skill-list"><li>Python</li><li>Java</li><li>C#</li><li>SQL</li><li>JavaScript</li><li>HTML / CSS</li></ul>
+              <ul class="skill-list"><li>Python</li><li>Java</li><li>C#</li><li>SQL</li><li>JavaScript</li><li>HTML / CSS</li><li>Flask</li><li>Git &amp; GitHub</li></ul>
             </article>
             <article class="skill-group">
               <h3>WEB &amp; DIGITAL</h3>
-              <ul class="skill-list"><li>React</li><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>UI/UX</li><li>Figma</li></ul>
+              <ul class="skill-list"><li>React</li><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>UI/UX</li><li>Figma</li><li>User Research</li><li>Wireframing</li><li>Prototyping</li><li>RTL Design</li></ul>
             </article>
             <article class="skill-group">
               <h3>AI &amp; TECHNOLOGY</h3>
-              <ul class="skill-list"><li>AI</li><li>RAG</li><li>AI Prototyping</li><li>Product Thinking</li><li>Drones</li></ul>
+              <ul class="skill-list"><li>AI</li><li>RAG</li><li>AI Prototyping</li><li>Product Thinking</li><li>AWS AI Fundamentals</li><li>Drones</li></ul>
             </article>
             <article class="skill-group">
               <h3>SOFT SKILLS</h3>
-              <ul class="skill-list"><li>Teamwork</li><li>Project Management</li><li>Communication</li><li>Problem Solving</li><li>Creativity</li><li>Leadership</li><li>Adaptability</li></ul>
+              <ul class="skill-list"><li>Teamwork</li><li>Project Management</li><li>Communication</li><li>Problem Solving</li><li>Creativity</li><li>Leadership</li><li>Adaptability</li><li>Arabic (Native)</li><li>English (Professional)</li></ul>
             </article>
           </div>
         </div>
@@ -390,6 +494,6 @@
       </div>
     </footer>
 
-    <script src="script.js?v=2"></script>
+    <script src="script.js?v=8"></script>
   </body>
 </html>

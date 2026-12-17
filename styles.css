@@ -667,3 +667,56 @@ html[dir="rtl"] .browser-lines span:first-child { width: 100%; }
 }
 .statement-inner .statement-emphasis { color: var(--blue); font-weight: 700; }
 .statement-inner .statement-emphasis span { color: var(--ink); }
+
+/* About */
+.availability { display: inline-flex; align-items: center; gap: 10px; margin: -12px 0 24px; padding: 7px 12px; border: 1px solid var(--ink); color: var(--ink); background: var(--white); font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.availability-dot { width: 8px; height: 8px; border-radius: 50%; background: #1fae5b; box-shadow: 0 0 0 4px rgba(31,174,91,.18); }
+.about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(28px, 5vw, 80px); align-items: start; }
+.about-copy p { max-width: 58ch; color: var(--muted); font-size: 1.05rem; line-height: 1.75; }
+.about-copy p + p { margin-top: 18px; }
+.about-copy .about-lead { color: var(--ink); font-size: clamp(1.4rem, 2.4vw, 2rem); font-weight: 750; line-height: 1.25; }
+
+/* Project facts */
+.projects .project-facts { display: grid; gap: 8px; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
+.projects .project-facts div { display: grid; grid-template-columns: 70px 1fr; gap: 12px; font-size: .85rem; }
+.projects .project-facts dt { color: var(--blue); font-size: .62rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; padding-top: 2px; }
+.projects .project-facts dd { color: var(--ink); font-weight: 650; }
+
+/* Process */
+.process-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 22px); list-style: none; }
+.process-step { position: relative; padding: clamp(22px, 2vw, 30px); border: 1px solid var(--ink); background: var(--white); box-shadow: 5px 5px 0 var(--ink); transition: transform .3s ease, box-shadow .3s ease; }
+.process-step:nth-child(even) { background: var(--blue-soft); }
+.process-step:hover { transform: translate(-3px, -3px); box-shadow: 8px 8px 0 var(--blue); }
+.process-number { display: block; margin-bottom: 40px; color: var(--blue); font-size: .72rem; font-weight: 800; letter-spacing: .16em; }
+.process-step h3 { margin-bottom: 12px; font-size: 1.3rem; text-transform: uppercase; }
+.process-step p { color: var(--muted); line-height: 1.6; }
+
+@media (max-width: 980px) {
+  .about-grid { grid-template-columns: 1fr; }
+  .process-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .process-grid { grid-template-columns: 1fr; }
+  }
+html[dir="rtl"] 
+/* Experience as parallel cards (roles run at the same time) */
+.timeline { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 22px); border-top: 0; }
+.timeline::before, .timeline-item::before, html[dir="rtl"] .timeline::before, html[dir="rtl"] .timeline-item::before { display: none; }
+.timeline-item, html[dir="rtl"] .timeline-item { display: flex; flex-direction: column; gap: 14px; padding: clamp(22px, 2vw, 30px); border: 1px solid var(--ink); background: var(--white); box-shadow: 5px 5px 0 var(--ink); opacity: 1; transform: none; transition: transform .3s ease, box-shadow .3s ease; }
+.timeline-item:hover, html[dir="rtl"] .timeline-item:hover { transform: translate(-3px, -3px); box-shadow: 8px 8px 0 var(--blue); }
+.timeline-item.is-active, .timeline-item.is-past, html[dir="rtl"] .timeline-item.is-active { opacity: 1; transform: none; }
+.timeline-details h3 { font-size: clamp(1.4rem, 2vw, 1.9rem); }
+@media (max-width: 760px) { .timeline { grid-template-columns: 1fr; } }
+
+/* Organisation logos beside the card title */
+.timeline-item:has(.timeline-logo), html[dir="rtl"] .timeline-item:has(.timeline-logo) { display: grid; grid-template-columns: 88px 1fr; grid-template-areas: "logo year" "logo title" "logo role" "text text"; column-gap: 18px; row-gap: 6px; align-items: start; }
+.timeline-item:has(.timeline-logo) .timeline-details { display: contents; }
+.timeline-item:has(.timeline-logo) .timeline-year { grid-area: year; align-self: end; }
+.timeline-item:has(.timeline-logo) .timeline-details h3 { grid-area: title; }
+.timeline-item:has(.timeline-logo) .timeline-role { grid-area: role; margin-top: 0; }
+.timeline-item:has(.timeline-logo) .timeline-details p { grid-area: text; margin-top: 12px; }
+.timeline-logo { grid-area: logo; align-self: center; display: block; width: 88px; height: 88px; object-fit: contain; }
+@media (max-width: 600px) {
+  .timeline-item:has(.timeline-logo), html[dir="rtl"] .timeline-item:has(.timeline-logo) { grid-template-columns: 64px 1fr; column-gap: 14px; }
+  .timeline-logo { width: 64px; height: 64px; }
+}
